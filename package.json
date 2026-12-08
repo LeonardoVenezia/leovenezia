@@ -18,5 +18,8 @@
     "react-dom": "18.2.0",
     "react-social-icons": "^5.15.0",
     "sass": "^1.62.1"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }
